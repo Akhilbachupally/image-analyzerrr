@@ -1,0 +1,23 @@
+# python -m venv myvenv 
+# .\myvenv\Scripts\activate
+#  pip install fastapi uvicorn pillow python-dotenv google-generativeai jinja2 python-multipart
+#  uvicorn main:app --reload
+
+# for pushing code in github
+# git init
+# git add .
+# git status
+# git remote add origin https://github.com/Akhilbachupally/Image-Analyzer.git
+# git remote -v
+# git branch -M main
+# git commit -m "Initial commit"
+# git push -u origin main 
+
+
+fastapi
+uvicorn
+pillow
+python-dotenv
+google-generativeai
+jinja2
+python-multipart
